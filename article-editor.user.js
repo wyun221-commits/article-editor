@@ -10,6 +10,9 @@
 // @grant       GM.setValue
 // @grant       GM.xmlHttpRequest
 // @connect     *
+// @version     1.0
+// @updateURL   https://raw.githubusercontent.com/wyun221-commits/article-editor/main/article-editor.user.js
+// @downloadURL https://raw.githubusercontent.com/wyun221-commits/article-editor/main/article-editor.user.js
 // ==/UserScript==
 
 const RV_ALL = "rv_bm_h_all", RV_DEL = "rv_bm_h_del", RV_TTL = 7 * 864e5;
