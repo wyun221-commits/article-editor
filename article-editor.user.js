@@ -10,7 +10,7 @@
 // @grant       GM.setValue
 // @grant       GM.xmlHttpRequest
 // @connect     *
-// @version     1.4
+// @version     1.3
 // @updateURL   https://raw.githubusercontent.com/wyun221-commits/article-editor/main/article-editor.user.js
 // @downloadURL https://raw.githubusercontent.com/wyun221-commits/article-editor/main/article-editor.user.js
 // ==/UserScript==
